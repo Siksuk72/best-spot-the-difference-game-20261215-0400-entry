@@ -1,6 +1,10 @@
 # Moonlit Market — Spot the Difference
 
 ![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Siksuk72/best-spot-the-difference-game-20261215-0400-entry/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Siksuk72/best-spot-the-difference-game-20261215-0400-entry/reward.svg)
+
+Entry for [Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400) on make.fun.
 
 A quiet hunt in three pictures. Each scene shows two near-identical
 hand-painted pictures side by side — **A · Original** and **B · Changed** —
