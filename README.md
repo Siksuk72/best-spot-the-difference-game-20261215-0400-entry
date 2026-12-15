@@ -1,5 +1,7 @@
 # Moonlit Market — Spot the Difference
 
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)
+
 A quiet hunt in three pictures. Each scene shows two near-identical
 hand-painted pictures side by side — **A · Original** and **B · Changed** —
 with **ten small changes** hidden between them: a lantern recoloured, a cat
