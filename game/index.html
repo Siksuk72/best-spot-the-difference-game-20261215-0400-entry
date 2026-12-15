@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlit Market — Spot the Difference</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="brandMoon" aria-hidden="true"></div>
+      <div>
+        <h1>Moonlit Market</h1>
+        <p>SPOT THE DIFFERENCE</p>
+      </div>
+    </div>
+    <div id="sceneBox">
+      <span id="sceneKicker">SCENE 1 OF 3</span>
+      <strong id="sceneName">Lantern Row at Night</strong>
+      <span id="sceneHint">Ten small changes hide between the twins.</span>
+    </div>
+    <div id="counterBox" aria-live="polite">
+      <span id="foundCount">0 / 10</span>
+      <span id="leftCount">10 LEFT</span>
+      <div id="pips" aria-hidden="true"></div>
+    </div>
+    <div id="statsBox">
+      <div><span>SCORE</span><strong id="scoreVal">0</strong></div>
+      <div><span>STREAK</span><strong id="streakVal">×0</strong></div>
+      <div><span>TIME</span><strong id="timeVal">2:30</strong></div>
+    </div>
+  </header>
+
+  <div id="timerTrack"><div id="timerFill"></div></div>
+
+  <nav id="toolbar" aria-label="Game controls">
+    <div id="sceneTabs" role="tablist" aria-label="Choose a scene">
+      <button type="button" class="tab active" data-scene="0">1 · Night Market</button>
+      <button type="button" class="tab" data-scene="1">2 · Harbour Dawn</button>
+      <button type="button" class="tab" data-scene="2">3 · The Orangery</button>
+    </div>
+    <div id="toolButtons">
+      <button type="button" id="hintBtn">◎ Hint <span id="hintCount">3</span> <kbd>H</kbd></button>
+      <button type="button" id="pauseBtn">❚❚ Pause <kbd>P</kbd></button>
+      <button type="button" id="restartBtn">↻ Restart <kbd>R</kbd></button>
+      <button type="button" id="muteBtn">♪ Sound <kbd>M</kbd></button>
+    </div>
+  </nav>
+
+  <main id="stage">
+    <figure class="panelWrap">
+      <figcaption><span class="panelTag tagA">A</span> Original picture</figcaption>
+      <canvas id="panelA" width="600" height="450" aria-label="Original picture. Click a difference."></canvas>
+    </figure>
+    <div id="versus" aria-hidden="true"><span>vs</span></div>
+    <figure class="panelWrap">
+      <figcaption><span class="panelTag tagB">B</span> Changed picture</figcaption>
+      <canvas id="panelB" width="600" height="450" aria-label="Changed picture. Click a difference."></canvas>
+    </figure>
+
+    <section id="overlay" hidden>
+      <div id="overlayCard">
+        <div id="overlayMoon" aria-hidden="true"></div>
+        <p id="overlayKicker">A QUIET HUNT IN THREE PICTURES</p>
+        <h2 id="overlayTitle">Moonlit Market</h2>
+        <p id="overlayText"></p>
+        <div id="overlayStars" aria-hidden="true"></div>
+        <div id="overlayButtons"></div>
+        <p id="overlayKeys">Click either picture · Arrows / WASD move the lens · Enter marks · H hint · P pause</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footbar">
+    <span id="message" aria-live="polite">Find all 10 differences before the lanterns dim.</span>
+    <span id="foundList" aria-label="Differences found so far"></span>
+    <span id="footKeys">Wrong tap: −5s &nbsp;·&nbsp; Hint: −10s &nbsp;·&nbsp; Streaks multiply points</span>
+  </footer>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
